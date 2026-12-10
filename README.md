@@ -129,3 +129,7 @@ The app itself uses no generative SI at runtime. Its reasons are written from th
 | Kazi Meherunnesa Eva | Crop and Climate Modeller |
 | Fardin Ahmed Alvi | Frontend and UX Designer |
 | Animesh Dey | Hardware and IoT Engineer |
+
+Our team page on the NASA Space Apps website on 10 December 2026, with the Global Nominee badge:
+
+<img src="docs/global-nominee-2026-12-10.png" width="500" alt="Team Groot's page on spaceappschallenge.org showing the Global Nominee badge, Cumilla, Bangladesh Local Event, Field Shift challenge">
