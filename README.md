@@ -2,15 +2,19 @@
 
 **Test-drive your next crop rotation on 40 years of NASA data, before you plant.**
 
-Team Groot · NASA Space Apps Challenge 2026 · *Field Shift: Adapting Farms with NASA Data*
-
-**Global Nominee:** selected by the judges of the Cumilla, Bangladesh Local Event to advance to Global Judging ([official team page](https://www.spaceappschallenge.org/2026/find-a-team/groot2/), [screenshot of 10 December 2026](docs/global-nominee-2026-12-10.png)).
+Team Groot · NASA Space Apps Challenge 2026 · *Field Shift: Adapting Farms with NASA Data* · **[Global Nominee](#global-nominee)**
 
 **Try it: https://spaul571.github.io/sky2root/** · [Video walkthrough (4 min)](https://youtu.be/ICkOCiKVnNE) · Demo: [7 slides](demo/Sky2Root-demo-slides.pdf) · [Methods](docs/METHODS.md) · [Validation](docs/VALIDATION.md)
 
 Farmers get about forty seasons in a lifetime, and shifting rains, heat at flowering and worn-out soil make old crop rotations fail more often. NASA already measures rain, heat, soil moisture and greenness for every field on Earth, but as satellite files, not answers. Sky2Root turns that data into a decision. Mark any field on Earth and say what matters most: a reliable harvest, saving water, healthier soil or animal feed. Sky2Root then simulates every season since 1985, day by day, for each candidate rotation, tests them against a hotter 2050 with five climate models, estimates what each does to the soil, and ranks them by your priorities. For each option it shows why it came up, the evidence, the possible benefits, what is unknown, and what to check locally.
 
 It supports farmers and advisers. It does not replace their judgement.
+
+## Global Nominee
+
+The NASA Space Apps GO Team announced us as one of the 2026 Global Nominees. Our team page on the NASA Space Apps website: https://www.spaceappschallenge.org/2026/find-a-team/groot2/
+
+<img src="docs/global-nominee-2026-12-10.png" width="500" alt="Team Groot's page on spaceappschallenge.org showing the Global Nominee badge, Cumilla, Bangladesh Local Event, Field Shift challenge">
 
 ## Run it
 
@@ -129,7 +133,3 @@ The app itself uses no generative SI at runtime. Its reasons are written from th
 | Kazi Meherunnesa Eva | Crop and Climate Modeller |
 | Fardin Ahmed Alvi | Frontend and UX Designer |
 | Animesh Dey | Hardware and IoT Engineer |
-
-Our team page on the NASA Space Apps website on 10 December 2026, with the Global Nominee badge:
-
-<img src="docs/global-nominee-2026-12-10.png" width="500" alt="Team Groot's page on spaceappschallenge.org showing the Global Nominee badge, Cumilla, Bangladesh Local Event, Field Shift challenge">
