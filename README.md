@@ -4,6 +4,8 @@
 
 Team Groot · NASA Space Apps Challenge 2026 · *Field Shift: Adapting Farms with NASA Data*
 
+**Global Nominee:** selected by the judges of the Cumilla, Bangladesh Local Event to advance to Global Judging ([official team page](https://www.spaceappschallenge.org/2026/find-a-team/groot2/), [screenshot of 10 December 2026](docs/global-nominee-2026-12-10.png)).
+
 **Try it: https://spaul571.github.io/sky2root/** · [Video walkthrough (4 min)](https://youtu.be/ICkOCiKVnNE) · Demo: [7 slides](demo/Sky2Root-demo-slides.pdf) · [Methods](docs/METHODS.md) · [Validation](docs/VALIDATION.md)
 
 Farmers get about forty seasons in a lifetime, and shifting rains, heat at flowering and worn-out soil make old crop rotations fail more often. NASA already measures rain, heat, soil moisture and greenness for every field on Earth, but as satellite files, not answers. Sky2Root turns that data into a decision. Mark any field on Earth and say what matters most: a reliable harvest, saving water, healthier soil or animal feed. Sky2Root then simulates every season since 1985, day by day, for each candidate rotation, tests them against a hotter 2050 with five climate models, estimates what each does to the soil, and ranks them by your priorities. For each option it shows why it came up, the evidence, the possible benefits, what is unknown, and what to check locally.
