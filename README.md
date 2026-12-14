@@ -12,7 +12,7 @@ It supports farmers and advisers. It does not replace their judgement.
 
 ## Global Nominee
 
-The NASA Space Apps GO Team announced us as one of the 2026 Global Nominees. Our team page on the NASA Space Apps website: https://www.spaceappschallenge.org/2026/find-a-team/groot2/
+Team Groot has been selected as one of the 48 Global Nominee Teams from Bangladesh. This year, the NASA Space Apps Challenge received 22,000+ project submissions, with 2,218 Global Nominees selected from Local Events and the Universal Event worldwide. Our team page on the NASA Space Apps website: https://www.spaceappschallenge.org/2026/find-a-team/groot2/
 
 <img src="docs/global-nominee-2026-12-10.png" width="500" alt="Team Groot's page on spaceappschallenge.org showing the Global Nominee badge, Cumilla, Bangladesh Local Event, Field Shift challenge">
 
@@ -87,7 +87,7 @@ See **[docs/METHODS.md](docs/METHODS.md)** for how every number is made and what
 | `tools/build_enso.js` | The Oceanic Niño Index from NOAA. Rerun it to keep "what the Pacific is doing now" current |
 | `tools/build_crop_photos.py` | Downloads the chosen crop photos from Wikimedia Commons, crops them and records their credits |
 | `tests/` | Unit tests, including FAO-56's worked example; translation and asset checks; a smoke test of the app at six device sizes |
-| `demo/` | The project demo: 7 slides (`slides.html`, printed to `Sky2Root-demo-slides.pdf`) and the 30-second video (`video.html`), built from screenshots of the app by the scripts in `demo/tools/` |
+| `demo/` | The demo slides (PDF) |
 
 ```bash
 node --test "tests/*.test.js"         # unit tests and translation checks
@@ -95,9 +95,6 @@ uv run --with playwright python tests/ui_smoke.py   # the real app in Chrome, ph
 node tools/build_fields.js            # download example fields (needs nothing but Node)
 node tools/validate.js                # check against SMAP, MODIS, FAOSTAT (see tools/extract_faostat.py first)
 uv run python -I tools/build_cmip6_deltas.py && uv run python -I tools/build_cmip6_deltas.py --assemble
-uv run --with playwright python demo/tools/make_shots.py                  # screenshots of the app for the demo
-uv run --with playwright --with pypdf python demo/tools/render_slides.py  # demo slides to PDF
-uv run --with playwright --with imageio-ffmpeg --with kokoro-onnx --with soundfile python demo/tools/render_video.py  # 30-second video
 ```
 
 ## How SI tools were used
@@ -122,7 +119,7 @@ The app itself uses no generative SI at runtime. Its reasons are written from th
 | NOAA Oceanic Niño Index (`app/data/enso.json`) | US Government work, public domain |
 | OpenStreetMap Nominatim (place search, country lookup) | ODbL; attribution to OpenStreetMap contributors |
 | FAO publications and EcoCrop parameters | Cited as sources; values used as scientific facts |
-| Satellite pictures in the demo (`demo/shots/`) | NASA HLS and Blue Marble through NASA GIBS, open |
+| Satellite pictures in the demo slides | NASA HLS and Blue Marble through NASA GIBS, open |
 
 ## Team Groot
 
